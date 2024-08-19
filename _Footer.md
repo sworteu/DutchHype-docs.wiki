@@ -1,1 +1,1 @@
-Copyright 2024 DutchHype B.V.
+Copyright 2024 **DutchHype B.V**. Documentation
