@@ -3,6 +3,8 @@
 * DutchHype Hardware
 * DutchHype Software
 
+***
+
 ### User Manual
 * Installation
 * Preparation
